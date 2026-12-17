@@ -7,7 +7,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     <copyright>© 2026 Asanilo</copyright>
-    <lastBuildDate>Thu, 21 May 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.asanilo.top/tags/%E7%BB%88%E7%AB%AF/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.asanilo.top/tags/%E7%BB%88%E7%AB%AF/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>请问 Herdr App，红色他妈的是什么颜色？</title>
+      <link>https://www.asanilo.top/posts/linux/herdr-app/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.asanilo.top/posts/linux/herdr-app/</guid>
+      <description>我给终端换个颜色，最后一个需要被通知这件事的居然是终端本人。</description>
+      
+    </item>
     
     <item>
       <title>Ghostty 提示音不响：audio bell vs system bell 排查</title>

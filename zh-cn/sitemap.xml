@@ -3,14 +3,8 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>https://www.asanilo.top/posts/linux/xdroid-pipewire-audio-troubleshooting/</loc>
-    <lastmod>2026-05-24T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://www.asanilo.top/</loc>
-    <lastmod>2026-05-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
@@ -25,8 +19,14 @@
     />
   </url>
   <url>
+    <loc>https://www.asanilo.top/posts/linux/herdr-app/</loc>
+    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://www.asanilo.top/posts/</loc>
-    <lastmod>2026-05-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
     <xhtml:link
@@ -39,6 +39,12 @@
       hreflang="zh-cn"
       href="https://www.asanilo.top/posts/"
     />
+  </url>
+  <url>
+    <loc>https://www.asanilo.top/posts/linux/xdroid-pipewire-audio-troubleshooting/</loc>
+    <lastmod>2026-05-24T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.asanilo.top/posts/linux/ghostty-bell-sound/</loc>
